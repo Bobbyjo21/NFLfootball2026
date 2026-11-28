@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-28T03:53:44.236Z",
+  "updatedAt": "2026-11-28T18:13:41.789Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1641,20 +1641,6 @@
     }
   },
   "games": [
-    {
-      "id": "401873083",
-      "week": 12,
-      "seasonType": 2,
-      "startDate": "2026-11-27T20:00Z",
-      "completed": true,
-      "neutralSite": false,
-      "venueId": 26,
-      "venue": "Acrisure Stadium",
-      "homeTeam": "Pittsburgh Steelers",
-      "awayTeam": "Denver Broncos",
-      "homePoints": 27,
-      "awayPoints": 5
-    },
     {
       "id": "401872656",
       "week": 1,
@@ -3992,6 +3978,20 @@
       "awayTeam": "Kansas City Chiefs",
       "homePoints": 13,
       "awayPoints": 10
+    },
+    {
+      "id": "401873083",
+      "week": 12,
+      "seasonType": 2,
+      "startDate": "2026-11-27T20:00Z",
+      "completed": true,
+      "neutralSite": false,
+      "venueId": 26,
+      "venue": "Acrisure Stadium",
+      "homeTeam": "Pittsburgh Steelers",
+      "awayTeam": "Denver Broncos",
+      "homePoints": 27,
+      "awayPoints": 5
     },
     {
       "id": "401873087",

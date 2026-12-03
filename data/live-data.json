@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-02T07:58:38.160Z",
+  "updatedAt": "2026-12-03T12:35:18.341Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1641,6 +1641,20 @@
     }
   },
   "games": [
+    {
+      "id": "401873096",
+      "week": 13,
+      "seasonType": 2,
+      "startDate": "2026-12-04T01:15Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": 18,
+      "venue": "SoFi Stadium",
+      "homeTeam": "Los Angeles Rams",
+      "awayTeam": "Kansas City Chiefs",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
     {
       "id": "401872656",
       "week": 1,
@@ -4146,20 +4160,6 @@
       "awayTeam": "Carolina Panthers",
       "homePoints": 20,
       "awayPoints": 38
-    },
-    {
-      "id": "401873096",
-      "week": 13,
-      "seasonType": 2,
-      "startDate": "2026-12-04T01:15Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": 18,
-      "venue": "SoFi Stadium",
-      "homeTeam": "Los Angeles Rams",
-      "awayTeam": "Kansas City Chiefs",
-      "homePoints": 0,
-      "awayPoints": 0
     },
     {
       "id": "401873098",

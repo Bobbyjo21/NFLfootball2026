@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-17T02:21:32.032Z",
+  "updatedAt": "2026-12-17T16:31:27.649Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1641,6 +1641,20 @@
     }
   },
   "games": [
+    {
+      "id": "401873124",
+      "week": 15,
+      "seasonType": 2,
+      "startDate": "2026-12-18T01:15Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": 17,
+      "venue": "SoFi Stadium",
+      "homeTeam": "Los Angeles Chargers",
+      "awayTeam": "San Francisco 49ers",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
     {
       "id": "401872656",
       "week": 1,
@@ -4552,20 +4566,6 @@
       "awayTeam": "Pittsburgh Steelers",
       "homePoints": 27,
       "awayPoints": 9
-    },
-    {
-      "id": "401873124",
-      "week": 15,
-      "seasonType": 2,
-      "startDate": "2026-12-18T01:15Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": 17,
-      "venue": "SoFi Stadium",
-      "homeTeam": "Los Angeles Chargers",
-      "awayTeam": "San Francisco 49ers",
-      "homePoints": 0,
-      "awayPoints": 0
     },
     {
       "id": "401873125",

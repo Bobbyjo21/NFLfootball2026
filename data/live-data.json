@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-17T16:31:27.649Z",
+  "updatedAt": "2026-12-18T01:28:48.491Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1653,7 +1653,7 @@
       "homeTeam": "Los Angeles Chargers",
       "awayTeam": "San Francisco 49ers",
       "homePoints": 0,
-      "awayPoints": 0
+      "awayPoints": 6
     },
     {
       "id": "401872656",

@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-19T01:15:49.588Z",
+  "updatedAt": "2026-12-19T15:27:44.987Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1641,6 +1641,34 @@
     }
   },
   "games": [
+    {
+      "id": "401873125",
+      "week": 15,
+      "seasonType": 2,
+      "startDate": "2026-12-19T22:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": 25,
+      "venue": "Lincoln Financial Field",
+      "homeTeam": "Philadelphia Eagles",
+      "awayTeam": "Seattle Seahawks",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401873126",
+      "week": 15,
+      "seasonType": 2,
+      "startDate": "2026-12-20T01:20Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": 3,
+      "venue": "Highmark Stadium",
+      "homeTeam": "Buffalo Bills",
+      "awayTeam": "Chicago Bears",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
     {
       "id": "401872656",
       "week": 1,
@@ -4566,34 +4594,6 @@
       "awayTeam": "San Francisco 49ers",
       "homePoints": 21,
       "awayPoints": 31
-    },
-    {
-      "id": "401873125",
-      "week": 15,
-      "seasonType": 2,
-      "startDate": "2026-12-19T22:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": 25,
-      "venue": "Lincoln Financial Field",
-      "homeTeam": "Philadelphia Eagles",
-      "awayTeam": "Seattle Seahawks",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401873126",
-      "week": 15,
-      "seasonType": 2,
-      "startDate": "2026-12-20T01:20Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": 3,
-      "venue": "Highmark Stadium",
-      "homeTeam": "Buffalo Bills",
-      "awayTeam": "Chicago Bears",
-      "homePoints": 0,
-      "awayPoints": 0
     },
     {
       "id": "401873133",

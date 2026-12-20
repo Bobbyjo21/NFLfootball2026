@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-20T15:41:00.013Z",
+  "updatedAt": "2026-12-20T20:02:02.718Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1652,8 +1652,8 @@
       "venue": "Lambeau Field",
       "homeTeam": "Green Bay Packers",
       "awayTeam": "Miami Dolphins",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 14,
+      "awayPoints": 7
     },
     {
       "id": "401873131",
@@ -1666,8 +1666,8 @@
       "venue": "Nissan Stadium",
       "homeTeam": "Tennessee Titans",
       "awayTeam": "Indianapolis Colts",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 20,
+      "awayPoints": 7
     },
     {
       "id": "401873130",
@@ -1680,8 +1680,8 @@
       "venue": "MetLife Stadium",
       "homeTeam": "New York Giants",
       "awayTeam": "Cleveland Browns",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 7,
+      "awayPoints": 10
     },
     {
       "id": "401873128",
@@ -1694,8 +1694,8 @@
       "venue": "Acrisure Stadium",
       "homeTeam": "Pittsburgh Steelers",
       "awayTeam": "Baltimore Ravens",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 10,
+      "awayPoints": 7
     },
     {
       "id": "401873134",
@@ -1708,8 +1708,8 @@
       "venue": "Raymond James Stadium",
       "homeTeam": "Tampa Bay Buccaneers",
       "awayTeam": "New Orleans Saints",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 16,
+      "awayPoints": 6
     },
     {
       "id": "401873127",
@@ -1722,8 +1722,8 @@
       "venue": "Northwest Stadium",
       "homeTeam": "Washington Commanders",
       "awayTeam": "Atlanta Falcons",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 14,
+      "awayPoints": 7
     },
     {
       "id": "401873129",
@@ -1736,8 +1736,8 @@
       "venue": "Bank of America Stadium",
       "homeTeam": "Carolina Panthers",
       "awayTeam": "Cincinnati Bengals",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 31,
+      "awayPoints": 13
     },
     {
       "id": "401873132",
@@ -1750,8 +1750,8 @@
       "venue": "Reliant Stadium",
       "homeTeam": "Houston Texans",
       "awayTeam": "Jacksonville Jaguars",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 3,
+      "awayPoints": 13
     },
     {
       "id": "401873135",

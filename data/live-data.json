@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-22T17:32:35.499Z",
+  "updatedAt": "2026-12-23T02:16:48.072Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -5044,20 +5044,6 @@
       "awayPoints": 0
     },
     {
-      "id": "401873159",
-      "week": 17,
-      "seasonType": 2,
-      "startDate": "2027-01-03T18:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": 29,
-      "venue": "Raymond James Stadium",
-      "homeTeam": "Tampa Bay Buccaneers",
-      "awayTeam": "Los Angeles Rams",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
       "id": "401873164",
       "week": 17,
       "seasonType": 2,
@@ -5138,6 +5124,20 @@
       "venue": "MetLife Stadium",
       "homeTeam": "New York Jets",
       "awayTeam": "Minnesota Vikings",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401873159",
+      "week": 17,
+      "seasonType": 2,
+      "startDate": "2027-01-03T18:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": 29,
+      "venue": "Raymond James Stadium",
+      "homeTeam": "Tampa Bay Buccaneers",
+      "awayTeam": "Los Angeles Rams",
       "homePoints": 0,
       "awayPoints": 0
     },

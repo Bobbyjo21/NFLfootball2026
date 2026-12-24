@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-24T02:35:52.057Z",
+  "updatedAt": "2026-12-24T17:15:07.020Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1641,6 +1641,20 @@
     }
   },
   "games": [
+    {
+      "id": "401873140",
+      "week": 16,
+      "seasonType": 2,
+      "startDate": "2026-12-25T01:15Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": 25,
+      "venue": "Lincoln Financial Field",
+      "homeTeam": "Philadelphia Eagles",
+      "awayTeam": "Houston Texans",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
     {
       "id": "401872656",
       "week": 1,
@@ -4776,20 +4790,6 @@
       "awayTeam": "New England Patriots",
       "homePoints": 20,
       "awayPoints": 23
-    },
-    {
-      "id": "401873140",
-      "week": 16,
-      "seasonType": 2,
-      "startDate": "2026-12-25T01:15Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": 25,
-      "venue": "Lincoln Financial Field",
-      "homeTeam": "Philadelphia Eagles",
-      "awayTeam": "Houston Texans",
-      "homePoints": 0,
-      "awayPoints": 0
     },
     {
       "id": "401873141",

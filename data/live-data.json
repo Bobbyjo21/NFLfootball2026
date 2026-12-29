@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-28T20:48:31.326Z",
+  "updatedAt": "2026-12-29T04:12:55.038Z",
   "sources": {
     "espn": true,
     "weather": "Open-Meteo at simulation time"
@@ -1652,8 +1652,8 @@
       "venue": "Ford Field",
       "homeTeam": "Detroit Lions",
       "awayTeam": "New York Giants",
-      "homePoints": 0,
-      "awayPoints": 0
+      "homePoints": 17,
+      "awayPoints": 10
     },
     {
       "id": "401872656",
